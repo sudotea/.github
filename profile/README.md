@@ -25,7 +25,6 @@ Okay.
 | [Pastebin](https://github.com/sudotea/pastebin) | Simple Paste Bin. |
 | [Typserif](https://github.com/sudotea/Typserif) | Self-hosted collaborative web editor for Typst. Live at [typserif.sirblob.co](https://typserif.sirblob.co). |
 | [Typserif Desktop](https://github.com/sudotea/typserif-desktop) | A desktop editor for Typst. |
-| [Typserif Bot](https://github.com/sudotea/typserif-bot) | Discord bot for the Typserif community: renders Typst and LaTeX, searches docs, looks up releases and issues. |
 
 ### Contributing
 
