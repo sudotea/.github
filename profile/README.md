@@ -5,9 +5,10 @@
 # sudotea
 
 ```console
-$ sudo brew tea
-[sudo] password for you: ********
-brewing...
+$ makemetea
+What? Make it yourself.
+$ sudotea
+Okay.
 ```
 
 *Small tools, brewed with root privileges and a warm cup of tea.*
