@@ -19,7 +19,9 @@ Okay.
 
 ### What's brewing
 
-Projects will show up here soon. Check the [repositories](https://github.com/orgs/sudotea/repositories) tab for what's on the stove.
+| Project | Description |
+| --- | --- |
+| [Playdex](https://github.com/sudotea/PLAYDEX) | Track, rate and review video games, build lists with friends and follow what they play. Live at [playdex.sirblob.co](https://playdex.sirblob.co). |
 
 ### Contributing
 
