@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sudotea/.github/main/assets/sudotea-logo.png" alt="sudotea logo" width="160" />
+<img src="https://raw.githubusercontent.com/sudotea/.github/main/assets/sudotea-logo-transparent.png" alt="sudotea logo" width="160" />
 
 # sudotea
 
