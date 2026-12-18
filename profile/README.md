@@ -22,6 +22,7 @@ Okay.
 | Project | Description |
 | --- | --- |
 | [Playdex](https://github.com/sudotea/PLAYDEX) | Track, rate and review video games, build lists with friends and follow what they play. Live at [playdex.sirblob.co](https://playdex.sirblob.co). |
+| [Pastebin](https://github.com/sudotea/pastebin) | Simple Paste Bin. |
 
 ### Contributing
 
