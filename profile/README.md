@@ -21,7 +21,7 @@ Okay.
 
 | Project | Description |
 | --- | --- |
-| [Playdex](https://github.com/sudotea/PLAYDEX) | Track, rate and review video games, build lists with friends and follow what they play. Live at [playdex.sirblob.co](https://playdex.sirblob.co). |
+| [Playdex](https://playdex.sirblob.co) | Track, rate and review video games, build lists with friends and follow what they play. Closed source. Live at [playdex.sirblob.co](https://playdex.sirblob.co). |
 | [Pastebin](https://github.com/sudotea/pastebin) | Simple Paste Bin. |
 | [Typserif](https://github.com/sudotea/Typserif) | Self-hosted collaborative web editor for Typst. Live at [typserif.sirblob.co](https://typserif.sirblob.co). |
 | [Typserif Desktop](https://github.com/sudotea/typserif-desktop) | A desktop editor for Typst. |
