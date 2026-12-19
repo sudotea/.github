@@ -11,7 +11,7 @@ $ sudotea
 Okay.
 ```
 
-*Small tools, brewed with root privileges and a warm cup of tea.*
+*Tools, brewed with a warm cup of tea.*
 
 </div>
 
