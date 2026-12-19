@@ -5,13 +5,13 @@
 # sudotea
 
 ```console
-$ makemetea
+$ make me tea
 What? Make it yourself.
-$ sudotea
+$ sudo make me tea
 Okay.
 ```
 
-*Tools, brewed with a warm cup of tea.*
+*Tools brewed with a warm cup of tea.*
 
 </div>
 
@@ -29,7 +29,3 @@ Okay.
 ### Contributing
 
 Contributions are welcome. Read the [contributing guide](https://github.com/sudotea/.github/blob/main/CONTRIBUTING.md) and the [code of conduct](https://github.com/sudotea/.github/blob/main/CODE_OF_CONDUCT.md) before opening an issue or pull request.
-
-### Maintainer
-
-- [SirBlobby](https://github.com/SirBlobby)
