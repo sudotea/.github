@@ -25,6 +25,7 @@ Okay.
 | [Pastebin](https://github.com/sudotea/pastebin) | Simple Paste Bin. |
 | [Typserif](https://github.com/sudotea/Typserif) | Self-hosted collaborative web editor for Typst. Live at [typserif.sudotea.dev](https://typserif.sudotea.dev). |
 | [Typserif Desktop](https://github.com/sudotea/typserif-desktop) | A desktop editor for Typst. |
+| [Typserif MCP](https://github.com/sudotea/typserif-mcp) | An MCP server that lets AI apps read, review and edit Typserif documents. |
 
 ### Contributing
 
